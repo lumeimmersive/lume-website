@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You had me at Halo · The Halo · Lumé</title>
+<meta name="description" content="Meet the Halo, Lumé's custom lightbox that shines light through your canvas so you can trace any image. Explore Afterglow florals, pet portraits and custom projects.">
+<link rel="icon" href="img/favicon.jpg" type="image/jpeg">
+<link rel="canonical" href="https://lumevancouver.com/halo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumé">
+<meta property="og:title" content="You had me at Halo · The Halo · Lumé">
+<meta property="og:description" content="Meet the Halo, Lumé's custom lightbox that shines light through your canvas so you can trace any image. Explore Afterglow florals, pet portraits and custom projects.">
+<meta property="og:url" content="https://lumevancouver.com/halo.html">
+<meta property="og:image" content="https://lumevancouver.com/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/halo-v2.css">
+</head>
+<body>
+<header class="nav">
+  <a class="nav-logo" href="index.html" aria-label="Lumé home"><img src="img/lume-logo.svg" alt="Lumé" width="120" height="28"></a>
+  <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span></button>
+  <nav class="menu" id="site-menu">
+    <a href="events.html">Events</a>
+    <a href="halo.html" aria-current="page">The Halo</a>
+    <a href="about.html">About</a>
+    <a href="collectors-club.html">The Collector’s Club</a>
+    <a href="artists.html">Artists in Residency</a>
+  </nav>
+  <a class="btn nav-book" href="events.html">Book a workshop</a>
+</header>
+
+<!-- 1 · What is the Halo -->
+<section class="sec" id="halo-intro">
+  <div class="hook-media" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="img/halo-hook.jpg">
+      <source src="img/halo-hook.mp4" type="video/mp4">
+      <source src="img/halo-hook.webm" type="video/webm">
+    </video>
+  </div>
+  <h1 class="big">You had me at… Halo</h1>
+  <p class="essay">At Lumé, light becomes part of the artwork. Our custom Halo lightboxes explore the interplay of colour, depth and illumination, transforming familiar imagery into something entirely different.</p>
+  <p class="essay">From delicate florals and personal portraits to architectural landmarks and artistic interpretations, each Halo offers a different way to explore light, colour and composition.</p>
+</section>
+
+<section class="sec" id="halo">
+  <div class="stage">
+    <div class="halo-text">
+      <h2 class="big">A custom lightbox you can only find at Lumé.</h2>
+      <p class="lede">It shines light through your canvas so you can trace any image, even if you haven’t drawn in years.</p>
+    </div>
+    <div class="halo-fig">
+      <svg class="halo-svg" viewBox="0 0 420 340" aria-label="Line drawing of the Halo lightbox in four states">
+        <defs><filter id="redglow" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+        <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter></defs>
+        <polygon class="panel-glow" points="110,143 150,113 300,113 260,143" filter="url(#redglow)"/>
+        <g class="lines" filter="url(#wobble)">
+          <path class="ln box" d="M70 150 L270 150 L270 300 L70 300 Z M70 150 L130 105 L330 105 L270 150 M270 150 L330 105 L330 255 L270 300"/>
+          <path class="ln seam" d="M70 225 L270 225 L330 180"/>
+          <g class="cup"><path class="ln" d="M82 100 L108 100 L104 126 L86 126 Z"/><path class="ln" d="M91 100 L86 68 M99 100 L106 70"/></g>
+          <polygon class="panel" points="95,140 125,118 205,118 175,140"/>
+          <g class="stool"><path class="fillbg ln" d="M95 220 L205 220 L205 318 L95 318 Z"/><path class="fillbg ln" d="M95 220 L127 196 L237 196 L205 220 Z"/><path class="fillbg ln" d="M205 220 L237 196 L237 294 L205 318 Z"/></g>
+        </g>
+      </svg>
+      <div class="states mono">
+        <div class="st on"><b>01 / Closed</b><span>Used for display.</span></div>
+        <div class="st"><b>02 / Lid on</b><span>Used as a desk.</span></div>
+        <div class="st"><b>03 / Open</b><span>Used for Afterglow class.</span></div>
+        <div class="st"><b>04 / Lifted</b><span>Set the angle you like.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="light">
+  <div class="light-grid">
+    <div class="light-copy">
+      <h2 class="big">Exploring Light as a Medium</h2>
+      <p class="sub">The “Invisible Player”.</p>
+      <p>Long before lightboxes, artists were finding ways to manipulate light on canvas.</p>
+      <p>From the soft transitions of sfumato to the dramatic contrasts of chiaroscuro and tenebrism, the masters used light and shadow to create depth, atmosphere and emotion. Join us as we explore these techniques through a contemporary lens.</p>
+    </div>
+    <figure class="light-frame">
+      <div class="teaser-slides light-slides" aria-roledescription="carousel" aria-label="Examples of light in art">
+        <div class="teaser-track">
+          <div class="teaser-slide is-on" data-style="" data-cap="Raphael, <cite>Sistine Madonna</cite> (detail), c. 1512">
+            <img src="img/halo-v2-cherubs.webp" alt="The two cherubs from Raphael’s Sistine Madonna, leaning on a ledge" width="1000" height="750">
+          </div>
+          <div class="teaser-slide" data-style="sfumato" data-cap="Leonardo da Vinci, <cite>Mona Lisa</cite> (detail), c. 1503–19. Sfumato.">
+            <img src="img/halo-v2-mona-lisa.webp" alt="Detail of Leonardo da Vinci’s Mona Lisa, her face softly blended into the shadows" width="1000" height="750" loading="lazy">
+          </div>
+          <div class="teaser-slide" data-style="chiaroscuro" data-cap="Rembrandt, <cite>Self-Portrait</cite>, 1659. Chiaroscuro.">
+            <img src="img/halo-v2-rembrandt.webp" alt="Rembrandt’s 1659 self-portrait, his face lit against a dark background" width="1000" height="750" loading="lazy">
+          </div>
+          <div class="teaser-slide" data-style="tenebrism" data-cap="Caravaggio, <cite>David with the Head of Goliath</cite>, c. 1606–07. Tenebrism.">
+            <img src="img/halo-v2-caravaggio.webp" alt="Caravaggio’s David holding the head of Goliath, lit sharply out of darkness" width="1000" height="750" loading="lazy">
+          </div>
+          <div class="teaser-slide" data-style="installations" data-cap="Olafur Eliasson, <cite>The Weather Project</cite>, Tate Modern, 2003. Installations.">
+            <img src="img/halo-v2-installation.webp" alt="Olafur Eliasson’s The Weather Project at Tate Modern: a huge glowing orange sun in a hazy hall, with visitors standing and sitting on the floor" width="1000" height="750" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <figcaption class="light-cap">Raphael, <cite>Sistine Madonna</cite> (detail), c. 1512</figcaption>
+      <ul class="examples-styles">
+        <li data-style="sfumato">Sfumato</li>
+        <li data-style="chiaroscuro">Chiaroscuro</li>
+        <li data-style="installations">Installations</li>
+        <li data-style="tenebrism">Tenebrism</li>
+      </ul>
+      <p class="light-credit">Artwork images: Wikimedia Commons (public domain; installation photo CC BY 2.0, by wonderferret)</p>
+    </figure>
+  </div>
+</section>
+
+<!-- 3 · What we offer -->
+<section class="sec" id="offer">
+  <h2 class="big">Choose your Halo</h2>
+  <div class="offer-grid">
+    <a class="offer-tile" href="events.html#afterglow">
+      <div class="offer-img"><img src="img/paintings/floral-peony.webp" alt="Pink peony painting on a blue background" width="720" height="720" loading="lazy"></div>
+      <div class="offer-body">
+        <h3>Signature Florals</h3>
+        <p>Our signature Lumé floral designs, reimagined through light and colour.</p>
+        <span class="offer-link">See the workshop →</span>
+      </div>
+    </a>
+    <a class="offer-tile" href="events.html#pet-portraits">
+      <div class="offer-img"><img src="img/pet-dog.webp" alt="Painting of a dog in a suit and bow tie on a yellow background" width="720" height="720" loading="lazy"></div>
+      <div class="offer-body">
+        <h3>Pet Portraits</h3>
+        <p>Send us a photo and we’ll prepare it for your Halo experience.</p>
+        <span class="offer-link">See the workshop →</span>
+      </div>
+    </a>
+    <div class="offer-tile">
+      <div class="offer-img"><img src="img/afterglow-city-still.webp" alt="A map and landmark drawings laid out on the lit Halo table" width="720" height="720" loading="lazy"></div>
+      <div class="offer-body">
+        <h3>Afterglow City</h3>
+        <span class="offer-tag">Launching 2027</span>
+        <p>Iconic cityscapes and romantic landmarks, each hand-drawn by our Lumé Artists.</p>
+      </div>
+    </div>
+    <div class="offer-tile">
+      <div class="offer-img"><img src="img/halo-v2-women-in-art.webp" alt="A woman in an arched blue frame, shown for the Women in Art collection" width="640" height="640" loading="lazy"></div>
+      <div class="offer-body">
+        <h3>Women in Art</h3>
+        <span class="offer-tag">Launching 2027</span>
+        <p>A collection celebrating the women who shaped art history, reimagined through the hands of our own artists.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · What's coming -->
+<section class="sec" id="coming">
+  <h2 class="big">Coming 2027</h2>
+  <ul class="coming-list">
+    <li>
+      <h3>Afterglow City</h3>
+      <p>Pick from our exclusive collection of iconic cityscapes and romantic landmarks, and build a world of endless possibilities.</p>
+    </li>
+    <li>
+      <h3>The Masters of Light</h3>
+      <p>A Renaissance and Baroque workshop. Rediscover how the great masters approached light, shadow and depth in painting.</p>
+    </li>
+    <li>
+      <h3>Women in Art</h3>
+      <p>Discover four influential women artists, Lee Krasner, Frida Kahlo, Yayoi Kusama and Emily Carr, through a different lens.</p>
+    </li>
+  </ul>
+  <p class="coming-cta"><a class="btn" href="https://luma.com/lumevancouver" target="_blank" rel="noopener">Follow on Luma for first notice</a></p>
+</section>
+
+<!-- 5 · Use the Halo your way -->
+<section class="sec has-clip" id="custom">
+  <div class="hook-media" aria-hidden="true">
+    <video class="trace-clip trace-clip-mobile" muted loop playsinline autoplay preload="none" poster="img/tracing-poster.webp" width="720" height="960">
+      <source src="img/tracing.mp4" type="video/mp4">
+      <source src="img/tracing.webm" type="video/webm">
+    </video>
+    <video class="trace-clip trace-clip-desktop" muted loop playsinline autoplay preload="none" poster="img/tracing-wide-poster.webp" width="960" height="540">
+      <source src="img/tracing-wide.mp4" type="video/mp4">
+      <source src="img/tracing-wide.webm" type="video/webm">
+    </video>
+    <img class="trace-still trace-still-mobile" src="img/tracing-poster.webp" alt="" width="720" height="960">
+    <img class="trace-still trace-still-desktop" src="img/tracing-wide-poster.webp" alt="" width="960" height="540">
+  </div>
+  <h2 class="big">Custom projects</h2>
+  <div class="examples-cta" style="margin-top:0">
+    <p class="lede">Looking to use our Halo to help you achieve your custom artwork? Book a drop in for yourself or your group.</p>
+    <p class="examples-actions">
+      <a class="btn" href="mailto:lumeyvr@gmail.com?subject=Drop-in%20booking">Book a drop-in</a>
+      <a class="btn btn-outline" href="events.html#enquire">Book a group</a>
+    </p>
+  </div>
+</section>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<footer class="site-foot">
+  <a class="foot-logo" href="index.html" aria-label="Lumé home"><img src="img/lume-logo.svg" alt="Lumé" width="120" height="28"></a>
+  <nav class="foot-links" aria-label="Footer">
+    <a href="https://drive.google.com/drive/folders/1uUHZfDp0epHlK-6nlJC4bQiOSHx_OHpY?usp=sharing" target="_blank" rel="noopener">Brand assets</a>
+    <a href="https://www.instagram.com/lumevancouver/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Lum%C3%A9+1325+Howe+St+Vancouver+BC" target="_blank" rel="noopener">1325 Howe St, Vancouver, BC</a>
+    <a href="mailto:lumeyvr@gmail.com">lumeyvr@gmail.com</a>
+  </nav>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/halo-v2.js"></script>
+</body>
+</html>

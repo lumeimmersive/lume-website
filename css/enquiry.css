@@ -1,0 +1,96 @@
+/* Private-booking enquiry form (events-enquiry.html). Reuses .up-card / .up-pill / .btn from site.css. */
+.enq{margin-top:28px;max-width:30em;animation:enqIn .28s ease-out}
+.enq[hidden],.enq [hidden]{display:none!important}
+@keyframes enqIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.enq{animation:none}}
+.enq fieldset{border:0;min-width:0}
+.enq-group{margin-top:28px}
+.enq-group:first-of-type{margin-top:0}
+.enq-label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;padding:0}
+.enq-label i{font-style:normal;text-transform:none;letter-spacing:.04em}
+.enq-honey{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+
+/* guest stepper + slider */
+.enq-stepper{display:grid;grid-template-columns:48px 1fr 48px;align-items:center;gap:12px}
+.enq-step{
+  width:48px;height:48px;border-radius:50%;border:1px solid rgba(244,239,230,.3);background:transparent;color:var(--cream);
+  font-family:var(--mono);font-size:22px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;
+}
+.enq-step:hover:not(:disabled){border-color:var(--cream)}
+.enq-step:disabled{opacity:.3;cursor:default}
+.enq-count{text-align:center;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.enq-count b{display:block;font-family:var(--serif);font-weight:400;font-size:44px;line-height:1.1;letter-spacing:-.03em;color:var(--cream);text-transform:none}
+.enq-count b+span{display:block}
+.enq-range{display:block;width:100%;height:44px;margin-top:6px;accent-color:var(--glow);background:transparent;cursor:pointer}
+.enq-nudge{margin-top:4px;font-family:var(--mono);font-size:12px;line-height:1.6;color:var(--glow)}
+.enq-small{margin-top:24px;padding:20px 0;border-top:1px solid rgba(244,239,230,.2);display:grid;gap:16px;justify-items:start}
+.enq-small p{font-family:var(--mono);font-size:13px;color:var(--glow)}
+.enq-small .btn{min-height:48px;padding:16px 22px}
+
+/* packages */
+.enq-pkgs{display:grid;gap:10px}
+.enq-pkg{
+  display:grid;gap:6px;position:relative;cursor:pointer;
+  min-height:72px;padding:16px 18px;border:1px solid rgba(244,239,230,.3);border-radius:16px;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.enq-pkg input,.enq-chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.enq-pkg:hover{border-color:var(--cream)}
+.enq-pkg-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.enq-pkg-top b{font-weight:400;font-size:22px;letter-spacing:-.02em}
+.enq-pkg-price{font-family:var(--mono);font-size:16px;letter-spacing:.02em}
+.enq-pkg-line{font-family:var(--mono);font-size:12px;line-height:1.5;opacity:.7}
+.enq-pkg.is-on{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.enq-pkg.is-on .enq-pkg-line{opacity:.7}
+.enq-pkg:focus-within,.enq-chip:focus-within{outline:2px solid var(--glow);outline-offset:2px}
+.enq-total{margin-top:18px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.enq-total b{display:inline-block;margin:0 6px;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1;letter-spacing:-.03em;color:var(--glow);text-transform:none;vertical-align:-3px}
+.enq-total span{font-size:11px}
+.enq-foot{margin-top:10px;font-family:var(--mono);font-size:11px;line-height:1.6;color:var(--muted)}
+
+/* fields */
+.enq-fields{margin-top:32px;display:grid;gap:20px}
+.enq-field{display:block;position:relative}
+.enq-field input,.enq-field textarea{
+  display:block;width:100%;min-height:48px;padding:12px 16px;
+  font-family:var(--mono);font-size:16px;color:var(--cream);background:transparent;color-scheme:dark;
+  border:1px solid rgba(244,239,230,.3);border-radius:12px;-webkit-appearance:none;appearance:none;
+}
+.enq-field textarea{resize:vertical;min-height:96px;line-height:1.5;font-size:14px}
+.enq-field input::placeholder,.enq-field textarea::placeholder{color:rgba(244,239,230,.35)}
+.enq-field input:focus,.enq-field textarea:focus{outline:2px solid var(--glow);outline-offset:1px;border-color:var(--glow)}
+.enq-field input[aria-invalid="true"],.enq-occ.is-bad .enq-chip span{border-color:var(--red)}
+.enq-err{display:block;margin-top:6px;font-family:var(--mono);font-size:12px;font-style:normal;color:#ff8f8e}
+.enq-occ{margin-top:0}
+.enq-chip{position:relative;display:inline-flex}
+.enq-chip span{
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--cream);
+  border:1px solid rgba(244,239,230,.3);border-radius:999px;padding:12px 14px;min-height:44px;
+  display:inline-flex;align-items:center;justify-content:center;transition:background .2s,color .2s;
+}
+.enq-chip:hover span{border-color:var(--cream)}
+.enq-chip input:checked+span{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+
+/* actions + states */
+.enq-error{margin-top:20px;padding:14px 16px;border:1px solid var(--red);border-radius:12px;font-family:var(--mono);font-size:13px;line-height:1.6;color:#ffb3b2}
+.enq-error a{color:var(--cream)}
+.enq-actions{margin-top:24px;display:grid;gap:8px;justify-items:stretch}
+.enq-send{width:100%;min-height:48px;padding:16px 18px}
+.enq-send:disabled{opacity:.6;cursor:default}
+.enq-cancel{
+  min-height:44px;background:transparent;border:0;cursor:pointer;color:var(--muted);
+  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px;
+}
+.enq-cancel:hover{color:var(--cream)}
+.enq-fine{margin-top:6px;text-align:center;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.enq-thanks{margin-top:4px;padding:28px 0 8px;border-top:1px solid rgba(244,239,230,.2);outline:none}
+.enq-thanks h3{font-size:32px;line-height:1.1;color:var(--glow)}
+.enq-thanks p{margin-top:12px;font-size:16px;line-height:1.5;color:rgba(244,239,230,.8)}
+.enq-thanks b{font-weight:400;color:var(--cream);word-break:break-all}
+.enq-thanks .enq-cancel{margin-top:12px}
+@media (min-width:701px){
+  .enq-send{width:auto;min-width:12em}
+  .enq-actions{display:flex;align-items:center;gap:20px}
+  .enq-fine{text-align:left}
+}
+.enq .up-pills{margin-top:0}

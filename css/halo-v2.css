@@ -1,0 +1,112 @@
+/* Halo page mock-up (halo-v2.html). Extra rules only; everything else comes from site.css. */
+
+/* 1 · What is the Halo */
+#halo-intro h1.big{max-width:12em;margin-bottom:24px}
+#halo-intro .essay + .essay{margin-top:18px}
+#halo-intro .essay{max-width:34em}
+
+/* 2 · What the Halo does */
+#tracing{min-height:min(78vh,760px)}
+#tracing .kicker,#light .kicker,#offer .kicker,#coming .kicker,#custom .kicker{position:relative;z-index:1}
+#tracing .ph-box{margin-bottom:0}
+
+#light{background:var(--ink);padding-top:72px;padding-bottom:80px}
+.light-grid{display:grid;grid-template-columns:1fr;gap:28px}
+#light h2{margin-bottom:12px;max-width:13em}
+#light .sub{font-size:clamp(18px,2vw,28px);letter-spacing:-.02em;margin-bottom:22px;color:var(--glow2)}
+#light .light-copy p{font-family:var(--mono);font-size:clamp(13px,1.15vw,16px);line-height:1.7;color:rgba(244,239,230,.9);max-width:40em}
+#light .light-copy p + p{margin-top:14px}
+.light-frame{margin:0}
+.light-slides{aspect-ratio:4/3;background:#120f0c;border:1px solid rgba(244,239,230,.1)}
+.light-slides .teaser-slide img{object-position:center}
+.light-cap{
+  margin-top:10px;min-height:2.9em;
+  font-family:var(--mono);font-size:11px;letter-spacing:.04em;line-height:1.5;color:var(--muted);
+}
+.light-cap cite{font-style:italic;color:rgba(244,239,230,.8)}
+#light .examples-styles{margin-top:18px}
+#light .examples-styles li{transition:background .3s,color .3s,border-color .3s}
+#light .examples-styles li.is-on{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.light-credit{margin-top:14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--muted)}
+@media (min-width:860px){
+  #light{padding-top:96px;padding-bottom:104px}
+  .light-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+}
+
+/* 3 · What we offer */
+#offer{padding-top:72px;padding-bottom:80px;background:var(--ink);border-top:1px solid rgba(244,239,230,.08)}
+#offer h2{margin-bottom:28px;max-width:12em}
+.offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.offer-tile{
+  display:flex;flex-direction:column;
+  color:inherit;text-decoration:none;
+  background:#0c0b0a;border:1px solid rgba(244,239,230,.12);border-radius:14px;overflow:hidden;
+}
+a.offer-tile:hover{border-color:rgba(244,239,230,.4)}
+.offer-img{aspect-ratio:1/1;background:#1a1612;overflow:hidden}
+.offer-img img{width:100%;height:100%;object-fit:cover;display:block}
+.offer-body{padding:12px 12px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.offer-tile h3{font-size:clamp(19px,2.2vw,28px);line-height:1.12;letter-spacing:-.03em}
+.offer-tag{
+  align-self:flex-start;
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;line-height:1.3;
+  color:#9db8ff;background:rgba(31,63,191,.28);border-radius:999px;padding:5px 9px;
+}
+.offer-tile p{font-family:var(--mono);font-size:11.5px;line-height:1.5;color:rgba(244,239,230,.8)}
+.offer-link{margin-top:auto;padding-top:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--glow);text-decoration:underline;text-underline-offset:3px}
+@media (min-width:860px){
+  #offer{padding-top:96px;padding-bottom:104px}
+  .offer-grid{grid-template-columns:repeat(4,1fr);gap:20px}
+  .offer-body{padding:16px 16px 20px}
+  .offer-tile p{font-size:12px}
+}
+
+/* 4 · What's coming */
+#coming{padding-top:72px;padding-bottom:80px;background:#0b0a09;border-top:1px solid rgba(244,239,230,.08)}
+#coming h2{margin-bottom:28px}
+.coming-list{list-style:none;display:grid;grid-template-columns:1fr;border-top:1px solid rgba(244,239,230,.18)}
+.coming-list li{padding:22px 0;border-bottom:1px solid rgba(244,239,230,.18)}
+.coming-when{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--glow);margin-bottom:8px}
+.coming-list h3{font-size:clamp(24px,2.6vw,36px);line-height:1.1;letter-spacing:-.03em;margin-bottom:8px}
+.coming-list p{font-family:var(--mono);font-size:12.5px;line-height:1.6;color:rgba(244,239,230,.82);max-width:34em}
+.coming-cta{margin-top:28px}
+.coming-cta .btn{min-height:48px}
+@media (max-width:700px){ .coming-cta .btn{width:100%} }
+@media (min-width:860px){
+  #coming{padding-top:96px;padding-bottom:104px}
+  .coming-list{grid-template-columns:repeat(3,1fr);border-top:0;gap:clamp(20px,3vw,44px)}
+  .coming-list li{border:0;border-top:1px solid rgba(244,239,230,.3);padding:22px 0 0}
+}
+
+/* 5 · Custom projects */
+#custom{padding-top:72px;padding-bottom:80px;background:var(--ink);border-top:1px solid rgba(244,239,230,.08)}
+#custom h2{margin-bottom:20px}
+#custom .lede{color:rgba(244,239,230,.92)}
+@media (min-width:860px){ #custom{padding-top:96px;padding-bottom:104px} }
+
+/* ---- Custom projects with the tracing clip as background (halo-v2 and halo-v3) ---- */
+#custom.has-clip{position:relative;overflow:hidden;isolation:isolate;background:var(--ink)}
+#custom.has-clip > h2,
+#custom.has-clip > .examples-cta{position:relative;z-index:1}
+#custom.has-clip .hook-media::after{
+  background:linear-gradient(180deg,rgba(5,5,5,.62) 0%,rgba(5,5,5,.70) 50%,rgba(5,5,5,.80) 100%);
+}
+#custom.has-clip .hook-media video,
+#custom.has-clip .hook-media img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;
+}
+#custom.has-clip .hook-media .trace-clip-desktop,
+#custom.has-clip .hook-media .trace-still{display:none}
+#custom.has-clip .hook-media .trace-clip-mobile{display:block}
+@media (min-width:821px){
+  #custom.has-clip .hook-media .trace-clip-mobile{display:none}
+  #custom.has-clip .hook-media .trace-clip-desktop{display:block}
+}
+@media (prefers-reduced-motion: reduce){
+  #custom.has-clip .hook-media .trace-clip{display:none}
+  #custom.has-clip .hook-media .trace-still-mobile{display:block}
+}
+@media (prefers-reduced-motion: reduce) and (min-width:821px){
+  #custom.has-clip .hook-media .trace-still-mobile{display:none}
+  #custom.has-clip .hook-media .trace-still-desktop{display:block}
+}

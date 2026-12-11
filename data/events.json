@@ -1,0 +1,271 @@
+{
+ "generated_at": "2026-12-11T01:24:54.069Z",
+ "source": "luma-public-feed",
+ "calendar": {
+  "id": "cal-80r5GxGivqPEMpH",
+  "url": "https://luma.com/lumevancouver",
+  "tags": [
+   {
+    "name": "Afterglow",
+    "upcoming": 6,
+    "id": "tag-xeBzOVhmBcpGogJ"
+   },
+   {
+    "name": "Around the studio",
+    "upcoming": 1,
+    "id": "tag-jtpRd8csycqqmH7"
+   },
+   {
+    "name": "Daily Drop-in",
+    "upcoming": 0,
+    "id": "tag-QDbXnuns09I6Bcx"
+   },
+   {
+    "name": "Members Only",
+    "upcoming": 0,
+    "id": "tag-8WsQcRKpbzTr4Fb"
+   },
+   {
+    "name": "Wine & Art Tasting",
+    "upcoming": 0,
+    "id": "tag-rIbX7DhB7mdbRMA"
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "evt-azzvLOUNGMvSWwG",
+   "slug": "6uqlfvzm",
+   "name": "Afterglow Friday",
+   "start": "2026-12-12T01:30:00.000Z",
+   "end": "2026-12-12T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/6uqlfvzm",
+   "image": "img/events/luma-5c66cdfd.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 7,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-3Wy67HVrI3zkcL6",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-HbOVsgdckFjW9Aq",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-nG3fFB7CHbYHu1S",
+   "slug": "lum-4kbs",
+   "name": "A Private Wine, Art & Culinary Experience At Lumé",
+   "start": "2026-12-13T01:00:00.000Z",
+   "end": "2026-12-13T03:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/lum-4kbs",
+   "image": "img/events/luma-cfac2143.webp",
+   "imageWidth": 450,
+   "imageHeight": 800,
+   "price": {
+    "cents": 18480,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 0,
+   "soldOut": true,
+   "approval": true,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-hMR5Q4E65pqUzLK",
+     "name": "Standard"
+    }
+   ],
+   "tags": [
+    "Around the studio"
+   ]
+  },
+  {
+   "id": "evt-0B4Xtjq3te5mMOH",
+   "slug": "edfhw2bc",
+   "name": "Afterglow Thursday",
+   "start": "2026-12-18T01:30:00.000Z",
+   "end": "2026-12-18T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/edfhw2bc",
+   "image": "img/events/luma-917b7cf0.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-rLx1uHPbyKw2niM",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-lEjllI77v38SRwY",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-w8ESrH72XycuAuc",
+   "slug": "j2a2hfkp",
+   "name": "Afterglow Friday",
+   "start": "2026-12-19T01:30:00.000Z",
+   "end": "2026-12-19T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/j2a2hfkp",
+   "image": "img/events/luma-5c66cdfd.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-1objGNzTyypFUsk",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-AHaHAIUx9mH0zci",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-Bb5GgDceatqpjFM",
+   "slug": "nleaq4pa",
+   "name": "Afterglow Saturday",
+   "start": "2026-12-19T22:00:00.000Z",
+   "end": "2026-12-19T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/nleaq4pa",
+   "image": "img/events/luma-5c66cdfd.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 13,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-9dUnyezQNPfcQjz",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-oynRYK23jAzVuyD",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-HI3iWFqQ4w2nTLl",
+   "slug": "hqcycp3t",
+   "name": "Afterglow Sunday",
+   "start": "2026-12-20T22:00:00.000Z",
+   "end": "2026-12-20T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/hqcycp3t",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 13,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-kUmtfXDjaOPLDoE",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-2Oo1CjpyPKJVBXN",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-0N09GaGbPzFBijA",
+   "slug": "w6kdhmll",
+   "name": "Afterglow Sunday",
+   "start": "2026-12-27T22:00:00.000Z",
+   "end": "2026-12-27T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/w6kdhmll",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 13,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-z1zYpDdTNp6CpsD",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-gqjyoHhMADqN1ex",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  }
+ ]
+}
