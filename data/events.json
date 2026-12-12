@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:38:51.523Z",
+ "generated_at": "2026-12-12T01:58:58.252Z",
  "source": "luma-public-feed",
  "calendar": {
   "id": "cal-80r5GxGivqPEMpH",
@@ -16,19 +16,9 @@
     "id": "tag-jtpRd8csycqqmH7"
    },
    {
-    "name": "Daily Drop-in",
+    "name": "popup",
     "upcoming": 0,
-    "id": "tag-QDbXnuns09I6Bcx"
-   },
-   {
-    "name": "Members Only",
-    "upcoming": 0,
-    "id": "tag-8WsQcRKpbzTr4Fb"
-   },
-   {
-    "name": "Wine & Art Tasting",
-    "upcoming": 0,
-    "id": "tag-rIbX7DhB7mdbRMA"
+    "id": "tag-CsXtDGRZ6lbw94d"
    }
   ]
  },
@@ -78,14 +68,11 @@
    "image": "img/events/luma-cfac2143.webp",
    "imageWidth": 450,
    "imageHeight": 800,
-   "price": {
-    "cents": 18480,
-    "currency": "CAD"
-   },
+   "price": null,
    "free": false,
    "spots": 0,
    "soldOut": true,
-   "approval": true,
+   "approval": false,
    "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
    "tickets": [
     {
