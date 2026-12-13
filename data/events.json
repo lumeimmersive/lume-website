@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:58:58.252Z",
+ "generated_at": "2026-12-13T00:44:00.934Z",
  "source": "luma-public-feed",
  "calendar": {
   "id": "cal-80r5GxGivqPEMpH",
@@ -7,7 +7,7 @@
   "tags": [
    {
     "name": "Afterglow",
-    "upcoming": 6,
+    "upcoming": 5,
     "id": "tag-xeBzOVhmBcpGogJ"
    },
    {
@@ -23,40 +23,6 @@
   ]
  },
  "events": [
-  {
-   "id": "evt-azzvLOUNGMvSWwG",
-   "slug": "6uqlfvzm",
-   "name": "Afterglow Friday",
-   "start": "2026-12-12T01:30:00.000Z",
-   "end": "2026-12-12T03:00:00.000Z",
-   "tz": "America/Vancouver",
-   "url": "https://luma.com/6uqlfvzm",
-   "image": "img/events/luma-5c66cdfd.webp",
-   "imageWidth": 800,
-   "imageHeight": 800,
-   "price": {
-    "cents": 7840,
-    "currency": "CAD"
-   },
-   "free": false,
-   "spots": 7,
-   "soldOut": false,
-   "approval": false,
-   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
-   "tickets": [
-    {
-     "id": "ttype-3Wy67HVrI3zkcL6",
-     "name": "Signature Bloom"
-    },
-    {
-     "id": "ttype-HbOVsgdckFjW9Aq",
-     "name": "Pet Portrait"
-    }
-   ],
-   "tags": [
-    "Afterglow"
-   ]
-  },
   {
    "id": "evt-nG3fFB7CHbYHu1S",
    "slug": "lum-4kbs",
