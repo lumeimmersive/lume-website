@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:44:00.934Z",
+ "generated_at": "2026-12-14T00:18:25.853Z",
  "source": "luma-public-feed",
  "calendar": {
   "id": "cal-80r5GxGivqPEMpH",
@@ -12,7 +12,7 @@
    },
    {
     "name": "Around the studio",
-    "upcoming": 1,
+    "upcoming": 0,
     "id": "tag-jtpRd8csycqqmH7"
    },
    {
@@ -23,33 +23,6 @@
   ]
  },
  "events": [
-  {
-   "id": "evt-nG3fFB7CHbYHu1S",
-   "slug": "lum-4kbs",
-   "name": "A Private Wine, Art & Culinary Experience At Lumé",
-   "start": "2026-12-13T01:00:00.000Z",
-   "end": "2026-12-13T03:30:00.000Z",
-   "tz": "America/Vancouver",
-   "url": "https://luma.com/lum-4kbs",
-   "image": "img/events/luma-cfac2143.webp",
-   "imageWidth": 450,
-   "imageHeight": 800,
-   "price": null,
-   "free": false,
-   "spots": 0,
-   "soldOut": true,
-   "approval": false,
-   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
-   "tickets": [
-    {
-     "id": "ttype-hMR5Q4E65pqUzLK",
-     "name": "Standard"
-    }
-   ],
-   "tags": [
-    "Around the studio"
-   ]
-  },
   {
    "id": "evt-0B4Xtjq3te5mMOH",
    "slug": "edfhw2bc",
@@ -100,7 +73,7 @@
     "currency": "CAD"
    },
    "free": false,
-   "spots": 15,
+   "spots": 13,
    "soldOut": false,
    "approval": false,
    "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
@@ -202,7 +175,7 @@
     "currency": "CAD"
    },
    "free": false,
-   "spots": 13,
+   "spots": 8,
    "soldOut": false,
    "approval": false,
    "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
