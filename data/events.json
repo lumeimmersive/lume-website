@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:21:16.459Z",
+ "generated_at": "2026-12-22T16:18:02.828Z",
  "source": "luma-public-feed",
  "calendar": {
   "id": "cal-80r5GxGivqPEMpH",
@@ -7,7 +7,7 @@
   "tags": [
    {
     "name": "Afterglow",
-    "upcoming": 1,
+    "upcoming": 23,
     "id": "tag-xeBzOVhmBcpGogJ"
    },
    {
@@ -50,6 +50,652 @@
     },
     {
      "id": "ttype-gqjyoHhMADqN1ex",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-SbwbGQgSXevCApV",
+   "slug": "ejtwvx9f",
+   "name": "Afterglow Saturday",
+   "start": "2027-01-02T22:00:00.000Z",
+   "end": "2027-01-02T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/ejtwvx9f",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-GTGsGRkwhTqFNod",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-1kq7hDFDCYRP1ny",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-YdpkGBPkcBOZWNV",
+   "slug": "2ejsyizq",
+   "name": "Afterglow Sunday",
+   "start": "2027-01-03T22:00:00.000Z",
+   "end": "2027-01-03T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/2ejsyizq",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-XsRTHGWxAIB8uq2",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-4qLjf7IJwfqPZ4Q",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-IgFP32eVWDJ1B6l",
+   "slug": "wsqnqgs8",
+   "name": "Afterglow Thursday",
+   "start": "2027-01-08T01:30:00.000Z",
+   "end": "2027-01-08T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/wsqnqgs8",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-BEOrrftL2mHB9LH",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-KnaG6BLE4Op39JI",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-OjE25SkulmqLofy",
+   "slug": "wfrhrlps",
+   "name": "Afterglow Friday (Afternoon)",
+   "start": "2027-01-08T22:00:00.000Z",
+   "end": "2027-01-08T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/wfrhrlps",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-36Sm3yGKZdhRgmc",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-kMWTtXi8RyXzbWJ",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-khR7Ls5llv6aY9v",
+   "slug": "kfq5s0oj",
+   "name": "Afterglow Friday",
+   "start": "2027-01-09T01:30:00.000Z",
+   "end": "2027-01-09T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/kfq5s0oj",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-EY8bEwUMvmjon0G",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-04tUpOQhbcPHUGt",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-II973t30Gc5tvwr",
+   "slug": "zpbtxi85",
+   "name": "Afterglow Saturday",
+   "start": "2027-01-09T22:00:00.000Z",
+   "end": "2027-01-09T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/zpbtxi85",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-HdBPr7WCG9lo6tF",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-l0WG1BBCnprHMOF",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-dzaStfP4RkET4IA",
+   "slug": "43nbhjdz",
+   "name": "Afterglow Sunday",
+   "start": "2027-01-10T22:00:00.000Z",
+   "end": "2027-01-10T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/43nbhjdz",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-npg6Tn1zKuYhMJl",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-PxiJno9vPA38omY",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-c6h5xhRiwaXcitz",
+   "slug": "4evl6cvz",
+   "name": "Afterglow Thursday",
+   "start": "2027-01-15T01:30:00.000Z",
+   "end": "2027-01-15T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/4evl6cvz",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-DtiL1vomVKWyf3E",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-GsbPe2loz7AHjMB",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-ENFWRO1nSRK0hFN",
+   "slug": "yh9ip904",
+   "name": "Afterglow Friday (Afternoon)",
+   "start": "2027-01-15T22:00:00.000Z",
+   "end": "2027-01-15T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/yh9ip904",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-7nMoCKQ7mI4BlUW",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-FM3TzD9Sv1hCYcz",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-EpSWqS8qLTYbCqT",
+   "slug": "fserzfrz",
+   "name": "Afterglow Friday",
+   "start": "2027-01-16T01:30:00.000Z",
+   "end": "2027-01-16T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/fserzfrz",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-jZrncfTJTVfUIYN",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-QeEryfWI06WYzzR",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-ay2O9cBBDV5MeXQ",
+   "slug": "6a8n5vta",
+   "name": "Afterglow Saturday",
+   "start": "2027-01-16T22:00:00.000Z",
+   "end": "2027-01-16T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/6a8n5vta",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-eyYbBmhGT28sc7A",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-83fcxpMfWesXwZI",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-bchAbCnP82Y4DBL",
+   "slug": "c73zlwux",
+   "name": "Afterglow Sunday",
+   "start": "2027-01-17T22:00:00.000Z",
+   "end": "2027-01-17T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/c73zlwux",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-2WHmNdYL2yopLff",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-trHwGsJIdXk5oo4",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-dNGlCetVmgzzpnX",
+   "slug": "12o80rxl",
+   "name": "Afterglow Thursday",
+   "start": "2027-01-22T01:30:00.000Z",
+   "end": "2027-01-22T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/12o80rxl",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-vJ1NFYAn3lEFI4t",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-7BqwGMNBXpfiTzJ",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-gWzIuoJD2DhJ6CO",
+   "slug": "2xs5uk8p",
+   "name": "Afterglow Friday (Afternoon)",
+   "start": "2027-01-22T22:00:00.000Z",
+   "end": "2027-01-22T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/2xs5uk8p",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-eXzAWVKoEaFIEc5",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-BDuOB9ltslL5FHW",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-TAFuJZtcEUZh9lm",
+   "slug": "rpouwpev",
+   "name": "Afterglow Friday",
+   "start": "2027-01-23T01:30:00.000Z",
+   "end": "2027-01-23T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/rpouwpev",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-nuAG790qAelvpdd",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-Pg0FU2x847mFRkn",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-yoXB93uCkFc5Mgr",
+   "slug": "8ohar5pd",
+   "name": "Afterglow Saturday",
+   "start": "2027-01-23T22:00:00.000Z",
+   "end": "2027-01-23T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/8ohar5pd",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-1TDvjTC6f0qT98e",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-kgF8W7xL3LwpHzB",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-Zr3wTiQv0z50fuS",
+   "slug": "sfjvvd2c",
+   "name": "Afterglow Sunday",
+   "start": "2027-01-24T22:00:00.000Z",
+   "end": "2027-01-24T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/sfjvvd2c",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-lZqRPkHjG7qRfXu",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-aWX5BHn0ac5Kumv",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-b8gNF14uMbWLCW9",
+   "slug": "k52ph95d",
+   "name": "Afterglow Thursday",
+   "start": "2027-01-29T01:30:00.000Z",
+   "end": "2027-01-29T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/k52ph95d",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-xH7hwJSGdJsHpvn",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-yJfAczBfsOwjIWs",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-CAogo0HAUrAxo0b",
+   "slug": "j9fike01",
+   "name": "Afterglow Friday (Afternoon)",
+   "start": "2027-01-29T22:00:00.000Z",
+   "end": "2027-01-29T23:30:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/j9fike01",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-RK3csVBuO75wFUk",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-HB6H5XBlgeQPawD",
      "name": "Pet Portrait"
     }
    ],
