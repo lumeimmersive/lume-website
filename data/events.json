@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:47:09.423Z",
+ "generated_at": "2026-12-28T19:33:57.710Z",
  "source": "luma-public-feed",
  "calendar": {
   "id": "cal-80r5GxGivqPEMpH",
@@ -7,7 +7,7 @@
   "tags": [
    {
     "name": "Afterglow",
-    "upcoming": 23,
+    "upcoming": 22,
     "id": "tag-xeBzOVhmBcpGogJ"
    },
    {
@@ -23,40 +23,6 @@
   ]
  },
  "events": [
-  {
-   "id": "evt-0N09GaGbPzFBijA",
-   "slug": "w6kdhmll",
-   "name": "Afterglow Sunday",
-   "start": "2026-12-27T22:00:00.000Z",
-   "end": "2026-12-27T23:30:00.000Z",
-   "tz": "America/Vancouver",
-   "url": "https://luma.com/w6kdhmll",
-   "image": "img/events/luma-bcf67c38.webp",
-   "imageWidth": 800,
-   "imageHeight": 800,
-   "price": {
-    "cents": 7840,
-    "currency": "CAD"
-   },
-   "free": false,
-   "spots": 4,
-   "soldOut": false,
-   "approval": false,
-   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
-   "tickets": [
-    {
-     "id": "ttype-z1zYpDdTNp6CpsD",
-     "name": "Signature Bloom"
-    },
-    {
-     "id": "ttype-gqjyoHhMADqN1ex",
-     "name": "Pet Portrait"
-    }
-   ],
-   "tags": [
-    "Afterglow"
-   ]
-  },
   {
    "id": "evt-SbwbGQgSXevCApV",
    "slug": "ejtwvx9f",
@@ -175,7 +141,7 @@
     "currency": "CAD"
    },
    "free": false,
-   "spots": 15,
+   "spots": 13,
    "soldOut": false,
    "approval": false,
    "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
@@ -696,6 +662,40 @@
     },
     {
      "id": "ttype-HB6H5XBlgeQPawD",
+     "name": "Pet Portrait"
+    }
+   ],
+   "tags": [
+    "Afterglow"
+   ]
+  },
+  {
+   "id": "evt-M57HFLO8tOGGDZJ",
+   "slug": "hqihv40z",
+   "name": "Afterglow Friday",
+   "start": "2027-01-30T01:30:00.000Z",
+   "end": "2027-01-30T03:00:00.000Z",
+   "tz": "America/Vancouver",
+   "url": "https://luma.com/hqihv40z",
+   "image": "img/events/luma-bcf67c38.webp",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "price": {
+    "cents": 7840,
+    "currency": "CAD"
+   },
+   "free": false,
+   "spots": 15,
+   "soldOut": false,
+   "approval": false,
+   "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
+   "tickets": [
+    {
+     "id": "ttype-xOHiCXo2kIm4eqw",
+     "name": "Signature Bloom"
+    },
+    {
+     "id": "ttype-sCETk3YBTdCZ1sl",
      "name": "Pet Portrait"
     }
    ],
