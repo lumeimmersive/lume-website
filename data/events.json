@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:52:08.296Z",
+ "generated_at": "2027-01-01T16:58:57.143Z",
  "source": "luma-public-feed",
  "calendar": {
   "id": "cal-80r5GxGivqPEMpH",
@@ -39,7 +39,7 @@
     "currency": "CAD"
    },
    "free": false,
-   "spots": 15,
+   "spots": 14,
    "soldOut": false,
    "approval": false,
    "location": "Lumé, 1325 Howe St, Vancouver, BC V6Z 1R7, Canada",
